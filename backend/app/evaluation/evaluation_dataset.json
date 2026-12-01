@@ -1,0 +1,602 @@
+{
+  "dataset_version": "1.0",
+  "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+  "questions": [
+    {
+      "question_id": "general-001",
+      "category": "general_college_information",
+      "question": "In what year was SRM University-AP established?",
+      "expected_answer": "SRM University-AP was established in 2017.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [4],
+        "required_facts": [
+          {"fact": "established in 2017", "required_terms": ["SRM University-AP", "2017"]}
+        ]
+      }
+    },
+    {
+      "question_id": "general-002",
+      "category": "general_college_information",
+      "question": "Where is SRM University-AP located?",
+      "expected_answer": "It is at Neerukonda, Mangalagiri Mandal, Guntur District, Andhra Pradesh, between Vijayawada and Guntur.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [4],
+        "required_facts": [
+          {"fact": "campus location", "required_terms": ["Neerukonda", "Mangalagiri", "Guntur", "Andhra Pradesh"]}
+        ]
+      }
+    },
+    {
+      "question_id": "general-003",
+      "category": "general_college_information",
+      "question": "Which is the nearest airport to SRM University-AP, and how far away is it?",
+      "expected_answer": "The nearest airport listed is Vijayawada Airport, 40 km away.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [4],
+        "required_facts": [
+          {"fact": "airport and distance", "required_terms": ["Vijayawada Airport", "40 km"]}
+        ]
+      }
+    },
+    {
+      "question_id": "general-004",
+      "category": "general_college_information",
+      "question": "What distances does the SRM AP booklet give for Vijayawada Junction and Guntur Junction?",
+      "expected_answer": "The booklet lists Vijayawada Junction at 23 km and Guntur Junction at 31 km.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [4],
+        "required_facts": [
+          {"fact": "Vijayawada Junction distance", "required_terms": ["Vijayawada Junction", "23"]},
+          {"fact": "Guntur Junction distance", "required_terms": ["Guntur Junction", "31 km"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-001",
+      "category": "courses_and_departments",
+      "question": "How many departments does the School of Engineering and Sciences (SEAS) consist of?",
+      "expected_answer": "SEAS consists of 10 departments.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [4],
+        "required_facts": [
+          {"fact": "SEAS department count", "required_terms": ["SEAS", "10 departments"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-002",
+      "category": "courses_and_departments",
+      "question": "Which undergraduate and postgraduate programme types, and research level, are listed for SEAS?",
+      "expected_answer": "The booklet lists UG B.Tech., B.Sc. (Hons.) and B.Sc.; PG M.Tech., Integrated M.Tech. and M.Sc.; and PhD.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [4],
+        "required_facts": [
+          {"fact": "UG programme types", "required_terms": ["B.Tech", "B.Sc. (Hons.)", "B.Sc."]},
+          {"fact": "PG programme types", "required_terms": ["M.Tech", "Integrated M.Tech", "M.Sc."]},
+          {"fact": "doctoral study", "required_terms": ["PhD"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-003",
+      "category": "courses_and_departments",
+      "question": "What duration and medium of instruction are stated for the B.Tech. programme?",
+      "expected_answer": "The B.Tech. programme is four years, and its medium of instruction is English.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [5],
+        "required_facts": [
+          {"fact": "programme duration", "required_terms": ["4 year"]},
+          {"fact": "medium", "required_terms": ["English"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-004",
+      "category": "courses_and_departments",
+      "question": "Does the SRM AP booklet list CSE with Artificial Intelligence and Machine Learning as a B.Tech. specialization?",
+      "expected_answer": "Yes. It lists Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (AI/ML).",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [5],
+        "required_facts": [
+          {"fact": "CSE AI/ML specialization", "required_terms": ["Computer Science and Engineering", "Artificial Intelligence", "Machine Learning"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-005",
+      "category": "courses_and_departments",
+      "question": "Which ECE specializations are listed in the SRM AP admission booklet?",
+      "expected_answer": "The listed ECE specializations are VLSI Design, Advanced Communication Systems, Advanced Signal Processing using AI/ML, and Embedded Systems and IoT.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [5],
+        "required_facts": [
+          {"fact": "ECE specializations", "required_terms": ["VLSI Design", "Advanced Communication Systems", "Advanced Signal Processing", "Embedded Systems", "IoT"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-006",
+      "category": "courses_and_departments",
+      "question": "What B.Sc. programmes and specializations are listed by SRM AP?",
+      "expected_answer": "The booklet lists Integrative Biology, Chemistry, Physics, Computer Science (with AI/ML and Big Data Analytics), and Mathematics (Pure Mathematics, Applied Mathematics, and Data Science and Industrial Mathematics).",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [16],
+        "required_facts": [
+          {"fact": "B.Sc. programme list", "required_terms": ["Integrative Biology", "Chemistry", "Physics", "Computer Science", "Mathematics"]},
+          {"fact": "Computer Science specializations", "required_terms": ["Artificial Intelligence and Machine Learning", "Big Data Analytics"]},
+          {"fact": "Mathematics specializations", "required_terms": ["Pure Mathematics", "Applied Mathematics", "Data Science", "Industrial Mathematics"]}
+        ]
+      }
+    },
+    {
+      "question_id": "departments-007",
+      "category": "courses_and_departments",
+      "question": "What are the listed durations of the B.Sc. (Hons.) and B.Sc. programmes?",
+      "expected_answer": "B.Sc. (Hons.) is four years and B.Sc. is three years.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [16],
+        "required_facts": [
+          {"fact": "B.Sc. (Hons.) duration", "required_terms": ["B.Sc. (Hons.)", "4 Years"]},
+          {"fact": "B.Sc. duration", "required_terms": ["B.Sc.", "3 years"]}
+        ]
+      }
+    },
+    {
+      "question_id": "admission-001",
+      "category": "admission_information",
+      "question": "What age requirement does the SRM AP booklet state for B.Tech. applicants?",
+      "expected_answer": "Applicants should have attained 16 years and 6 months by 31 July of the calendar year in which the Class 12 board examination is to be held.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6],
+        "required_facts": [
+          {"fact": "minimum age and cutoff date", "required_terms": ["16 years and 6 months", "31st of July"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-001",
+      "category": "eligibility_criteria",
+      "question": "What is the minimum Class X aggregate stated for B.Tech. eligibility at SRM AP?",
+      "expected_answer": "A minimum aggregate score of 60% or equivalent grade point in Class X is stated.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6],
+        "required_facts": [
+          {"fact": "Class X minimum", "required_terms": ["Class X", "60%"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-002",
+      "category": "eligibility_criteria",
+      "question": "What minimum Class 12 subject aggregate is stated for B.Tech. applicants?",
+      "expected_answer": "The booklet requires at least 60% aggregate or equivalent grade in Physics, Mathematics, and one accepted third subject; admission confirmation is subject to meeting the stated minimum.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6],
+        "required_facts": [
+          {"fact": "Class 12 subject aggregate", "required_terms": ["60%", "Physics", "Mathematics"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-003",
+      "category": "eligibility_criteria",
+      "question": "Which two subjects are compulsory in the stated Indian Class 12 B.Tech. subject combination?",
+      "expected_answer": "Physics and Mathematics are compulsory subjects.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6],
+        "required_facts": [
+          {"fact": "compulsory subjects", "required_terms": ["Physics", "Mathematics", "compulsory"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-004",
+      "category": "eligibility_criteria",
+      "question": "Which third subjects may be used in the stated B.Tech. Class 12 subject combination?",
+      "expected_answer": "The listed choices are Chemistry, Computer Science, Information Technology, Informatics Practices, Artificial Intelligence, and Engineering Graphics.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6],
+        "required_facts": [
+          {"fact": "accepted third subjects", "required_terms": ["Chemistry", "Computer Science", "Information Technology", "Informatics Practices", "Artificial Intelligence", "Engineering Graphics"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-005",
+      "category": "eligibility_criteria",
+      "question": "What GCE A-Level grades and subjects are listed for B.Tech. eligibility?",
+      "expected_answer": "The booklet states a minimum C grade in Physics and Mathematics and in one of Chemistry, Computer Science, Information Technology, Informatics Practices, Artificial Intelligence, or Engineering Graphics; Physics and Mathematics are compulsory.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6],
+        "required_facts": [
+          {"fact": "GCE grade and required subjects", "required_terms": ["Minimum C grade", "Physics", "Mathematics"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-006",
+      "category": "eligibility_criteria",
+      "question": "What International Baccalaureate points and subject levels are stated for B.Tech. eligibility?",
+      "expected_answer": "The booklet states a minimum of 4 points each in Physics, Mathematics, and one accepted third subject. Two subjects at Higher Level and one at Standard Level are mandatory.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [6, 7],
+        "required_facts": [
+          {"fact": "IB points", "required_terms": ["4 points", "Physics", "Mathematics"]},
+          {"fact": "IB subject levels", "required_terms": ["2 subjects", "Higher Level", "1 subject", "Standard Level"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-007",
+      "category": "eligibility_criteria",
+      "question": "What additional schooling condition is stated for applicants with NIOS qualifications?",
+      "expected_answer": "Applicants who completed +2/Intermediate or equivalent under NIOS must have completed Class 10 or equivalent through regular schooling, or vice versa.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [7],
+        "required_facts": [
+          {"fact": "NIOS schooling condition", "required_terms": ["NIOS", "10th standard", "regular schooling"]}
+        ]
+      }
+    },
+    {
+      "question_id": "eligibility-008",
+      "category": "eligibility_criteria",
+      "question": "What percentage precision rule does the B.Tech. admission booklet give for calculating Class 10 and Class 12 PCM aggregates?",
+      "expected_answer": "The aggregate should be calculated to three decimal points and not rounded to the nearest integer.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [8],
+        "required_facts": [
+          {"fact": "percentage calculation precision", "required_terms": ["3 decimal points", "not be rounded"]}
+        ]
+      }
+    },
+    {
+      "question_id": "admission-002",
+      "category": "admission_information",
+      "question": "What examination performance does the booklet identify as the basis for B.Tech. admission?",
+      "expected_answer": "Admission is based on meeting the listed eligibility conditions and performance in SRMJEEE or SRMAPET.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [7],
+        "required_facts": [
+          {"fact": "B.Tech. admission basis", "required_terms": ["eligibility conditions", "SRMJEEE", "SRMAPET"]}
+        ]
+      }
+    },
+    {
+      "question_id": "admission-003",
+      "category": "admission_information",
+      "question": "What additional selection steps apply to CSE in Product Engineering with AI and CSE in AI & Future Technologies?",
+      "expected_answer": "These programmes require two additional selection rounds. Applicants need an SRMJEEE rank within the CSE cutoff, must clear a written examination and be shortlisted for interview, and must be selected through the interview.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [7],
+        "required_facts": [
+          {"fact": "additional selection rounds", "required_terms": ["two additional selection rounds"]},
+          {"fact": "rank and written examination", "required_terms": ["SRMJEEE", "cut-off rank", "written exam"]},
+          {"fact": "interview selection", "required_terms": ["shortlisted for interview", "selected for admission"]}
+        ]
+      }
+    },
+    {
+      "question_id": "admission-004",
+      "category": "admission_information",
+      "question": "When can a provisionally admitted B.Tech. applicant have admission cancelled for missing documents?",
+      "expected_answer": "Admission may be cancelled if the applicant does not submit the relevant original documents during enrolment before the university-stipulated date.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [8],
+        "required_facts": [
+          {"fact": "original document submission deadline", "required_terms": ["original", "during enrolment", "date stipulated"]}
+        ]
+      }
+    },
+    {
+      "question_id": "fees-001",
+      "category": "fee_structure",
+      "question": "What is the listed regular annual tuition fee for CSE with AI/ML at SRM AP, before any scholarship?",
+      "expected_answer": "The 2026–2027 booklet lists the regular yearly tuition fee for CSE with AI/ML as ₹4,00,000, subject to revision.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [9],
+        "required_facts": [
+          {"fact": "regular annual CSE AI/ML tuition", "required_terms": ["AI/ML", "₹4,00,000", "Yearly Tuition"]}
+        ]
+      },
+      "disallowed_claims": ["₹40,000"]
+    },
+    {
+      "question_id": "fees-002",
+      "category": "fee_structure",
+      "question": "What is the regular yearly tuition fee listed for the CSE programme?",
+      "expected_answer": "The listed regular yearly tuition fee for CSE is ₹4,00,000, subject to revision.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [9],
+        "required_facts": [
+          {"fact": "regular CSE yearly fee", "required_terms": ["CSE", "₹4,00,000", "Yearly Tuition"]}
+        ]
+      }
+    },
+    {
+      "question_id": "fees-003",
+      "category": "fee_structure",
+      "question": "What regular yearly tuition fee is listed for CSE with Cyber Security?",
+      "expected_answer": "The listed regular yearly tuition fee for CSE with Cyber Security is ₹3,60,000, subject to revision.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [9],
+        "required_facts": [
+          {"fact": "Cyber Security yearly fee", "required_terms": ["Cyber Security", "₹3,60,000", "Yearly Tuition"]}
+        ]
+      }
+    },
+    {
+      "question_id": "fees-004",
+      "category": "fee_structure",
+      "question": "What yearly tuition fee is listed for CSE in AI & Future Technologies and Product Engineering with AI, and do scholarships apply?",
+      "expected_answer": "Both programmes are listed at ₹4,60,000 per year, and the booklet says scholarships do not apply to either programme.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [9],
+        "required_facts": [
+          {"fact": "yearly fee", "required_terms": ["AI & Future Technologies", "Product Engineering with AI", "₹4,60,000"]},
+          {"fact": "scholarship exclusion", "required_terms": ["scholarships do not apply"]}
+        ]
+      }
+    },
+    {
+      "question_id": "fees-005",
+      "category": "fee_structure",
+      "question": "What yearly tuition fee is listed for the B.Sc. programmes?",
+      "expected_answer": "The booklet lists the B.Sc. yearly tuition fee as ₹1,55,000, subject to revision.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [18],
+        "required_facts": [
+          {"fact": "B.Sc. yearly fee", "required_terms": ["₹1,55,000", "Yearly Tuition Fee"]}
+        ]
+      }
+    },
+    {
+      "question_id": "scholarships-001",
+      "category": "scholarships",
+      "question": "For the Equitable Representation Scholarship table for CSE and CSE with AI/ML, what are Category A's yearly tuition fee and concession?",
+      "expected_answer": "Category A lists a yearly tuition fee of ₹40,000 and a 90% concession for the CSE and CSE with AI/ML scholarship table.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [13],
+        "required_facts": [
+          {"fact": "Category A fee and concession", "required_terms": ["Category A", "₹40,000", "90%"]}
+        ]
+      }
+    },
+    {
+      "question_id": "scholarships-002",
+      "category": "scholarships",
+      "question": "For the Equitable Representation Scholarship table for CSE and CSE with AI/ML, what are Category B's yearly tuition fee and concession?",
+      "expected_answer": "Category B lists a yearly tuition fee of ₹1,00,000 and a 75% concession.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [13],
+        "required_facts": [
+          {"fact": "Category B fee and concession", "required_terms": ["Category B", "₹1,00,000", "75%"]}
+        ]
+      }
+    },
+    {
+      "question_id": "scholarships-003",
+      "category": "scholarships",
+      "question": "For the Equitable Representation Scholarship table for CSE and CSE with AI/ML, what are Category C's yearly tuition fee and concession?",
+      "expected_answer": "Category C lists a yearly tuition fee of ₹2,00,000 and a 50% concession.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [13],
+        "required_facts": [
+          {"fact": "Category C fee and concession", "required_terms": ["Category C", "₹2,00,000", "50%"]}
+        ]
+      }
+    },
+    {
+      "question_id": "scholarships-004",
+      "category": "scholarships",
+      "question": "What academic renewal conditions are stated for the B.Tech. Founder's Scholarship?",
+      "expected_answer": "Renewal requires at least 9.00 CGPA at the end of the preceding academic year with no outstanding arrears, at least 75% aggregate attendance across courses in the previous year, and no disciplinary action.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [10],
+        "required_facts": [
+          {"fact": "CGPA and arrears condition", "required_terms": ["9.00 CGPA", "without any outstanding arrears"]},
+          {"fact": "attendance condition", "required_terms": ["75%", "attendance"]},
+          {"fact": "disciplinary condition", "required_terms": ["disciplinary action against the student"]}
+        ]
+      }
+    },
+    {
+      "question_id": "scholarships-005",
+      "category": "scholarships",
+      "question": "Who is the Equitable Representation Scholarship intended to support, and what renewal condition is stated?",
+      "expected_answer": "It is intended for first-year B.Tech. students admitted through SRMJEEE from traditionally underrepresented states and Union Territories; the booklet says it is renewed without any condition.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [12],
+        "required_facts": [
+          {"fact": "intended applicants", "required_terms": ["first year of B.Tech", "underrepresented states", "Union Territories"]},
+          {"fact": "renewal", "required_terms": ["renewed without any condition"]}
+        ]
+      }
+    },
+    {
+      "question_id": "hostel-001",
+      "category": "hostel_information",
+      "question": "For 2026–2027, what total payable amount is listed for a domestic two-sharing AC hostel room, and what is included?",
+      "expected_answer": "The total payable is ₹2,05,000: ₹1,25,000 room rent, ₹70,000 mess charges, and a ₹10,000 one-time refundable caution deposit.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [85],
+        "required_facts": [
+          {"fact": "two-sharing AC room rent", "required_terms": ["2 Sharing", "AC", "₹1,25,000"]},
+          {"fact": "mess and deposit", "required_terms": ["₹70,000", "₹10,000", "refundable"]},
+          {"fact": "total payable", "required_terms": ["₹2,05,000"]}
+        ]
+      }
+    },
+    {
+      "question_id": "hostel-002",
+      "category": "hostel_information",
+      "question": "What total payable amount does the 2026–2027 domestic hostel table list for a three-sharing non-AC room?",
+      "expected_answer": "The listed total payable for a three-sharing non-AC room is ₹1,55,000, including ₹75,000 room rent, ₹70,000 mess charges, and a ₹10,000 refundable caution deposit.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [85],
+        "required_facts": [
+          {"fact": "three-sharing non-AC room rent", "required_terms": ["3 Sharing", "Non-AC", "₹75,000"]},
+          {"fact": "mess and deposit", "required_terms": ["₹70,000", "₹10,000"]},
+          {"fact": "total payable", "required_terms": ["₹1,55,000"]}
+        ]
+      }
+    },
+    {
+      "question_id": "hostel-003",
+      "category": "hostel_information",
+      "question": "How are hostel rooms assigned according to the SRM AP admission booklet?",
+      "expected_answer": "Hostel rooms are assigned on a first-come-first-serve basis, subject to room availability when requested.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [87],
+        "required_facts": [
+          {"fact": "room allocation", "required_terms": ["first-come-first-serve", "availability"]}
+        ]
+      }
+    },
+    {
+      "question_id": "transport-001",
+      "category": "transport_and_other_information",
+      "question": "From which places does the SRM AP booklet say dayboarder transport is available?",
+      "expected_answer": "The listed locations are Vijayawada, Guntur, Tadepalli, Tenali, and Raintree Park.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [86],
+        "required_facts": [
+          {"fact": "transport locations", "required_terms": ["Vijayawada", "Guntur", "Tadepalli", "Tenali", "Raintree Park"]}
+        ]
+      }
+    },
+    {
+      "question_id": "transport-002",
+      "category": "transport_and_other_information",
+      "question": "What one-year transport fees are listed for 1–30 km, 31–60 km, and 61 km or more, both ways?",
+      "expected_answer": "The listed one-year fees are ₹60,000 for 1–30 km, ₹65,000 for 31–60 km, and ₹70,000 for 61 km or more, both ways.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [86],
+        "required_facts": [
+          {"fact": "1-30 km fare", "required_terms": ["1 - 30 Kms", "₹60,000"]},
+          {"fact": "31-60 km fare", "required_terms": ["31 - 60 Kms", "₹65,000"]},
+          {"fact": "61 km or more fare", "required_terms": ["61 - Above Kms", "₹70,000"]}
+        ]
+      }
+    },
+    {
+      "question_id": "transport-003",
+      "category": "transport_and_other_information",
+      "question": "What one-time registration fee and academic caution deposit are listed in the additional charges?",
+      "expected_answer": "The listed one-time non-refundable registration fee is ₹10,000, and the refundable academic caution deposit is ₹5,000.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [86],
+        "required_facts": [
+          {"fact": "registration fee", "required_terms": ["One-time Registration Fee", "Non-refundable", "₹10,000"]},
+          {"fact": "academic caution deposit", "required_terms": ["Academic Caution Deposit", "Refundable", "₹5,000"]}
+        ]
+      }
+    },
+    {
+      "question_id": "admission-005",
+      "category": "admission_information",
+      "question": "What application fee does the SRM AP admission booklet list, and is it refundable?",
+      "expected_answer": "The application fee is ₹1,400 and is non-refundable.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [87],
+        "required_facts": [
+          {"fact": "application fee and refundability", "required_terms": ["₹1400", "Non-Refundable"]}
+        ]
+      }
+    },
+    {
+      "question_id": "admission-006",
+      "category": "admission_information",
+      "question": "Where does the SRM AP booklet direct applicants to access the online application portal?",
+      "expected_answer": "The booklet directs applicants to https://www.srmap.edu.in/admission/.",
+      "source_document": "Admission-Booklet-AY-2026-2027-Domestic.pdf",
+      "expected_source_information": {
+        "source_category": "official_srm_ap",
+        "pages": [87],
+        "required_facts": [
+          {"fact": "online application portal", "required_terms": ["srmap.edu.in/admission"]}
+        ]
+      }
+    }
+  ]
+}

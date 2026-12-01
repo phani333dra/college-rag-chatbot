@@ -1,0 +1,69 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.cache
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*api_key*
+*apikey*
+*secret*
+*credentials*
+
+# Testing and coverage output
+.coverage
+htmlcov/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local databases, backups, source documents, and archives
+backups/
+data/uploads/
+data/vector_store/
+data/chroma/
+data/kaggle/
+data/*
+!data/.gitkeep
+*.sqlite3
+*.db
+*.bin
+*.pdf
+*.zip
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+*.tmp.*
+*.temp
+*.swp
+*~
+build/
+dist/
+*.egg-info/
+
+# Ignore generated benchmark results except the submission workbook and CSV
+benchmark/results/*
+!benchmark/results/README.md
+!benchmark/results/High_Confidence_QA_50_20261130T065107Z.xlsx
+!benchmark/results/High_Confidence_QA_50_20261130T065107Z.csv
+benchmark/dataset/*system_verified_draft*.csv
+benchmark/**/__pycache__/
+benchmark/**/*_tmp.py
+benchmark/**/*live*response*.json
+benchmark/**/*live_api*.json
